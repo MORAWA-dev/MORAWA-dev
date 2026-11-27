@@ -50,6 +50,7 @@
 |------|-------------|
 | [dakikobo](https://github.com/MORAWA-dev/dakikobo) | 🏆 AI-powered agricultural advisor for smallholder farmers in Burkina Faso (RAG + Gemini) |
 | [AgroHydrology-Hybrid-Model](https://github.com/MORAWA-dev/AgroHydrology-Hybrid-Model) | Hybrid Physics-AI model (Mini-SWAT + Random Forest) for rainfall-runoff prediction |
+| [WeedCube hyperspectral classification](https://github.com/MORAWA-dev/weedcube-hyperspectral-classification) | Independent secondary analysis: 160 hyperspectral images, 32,000 patches, RF/SVM and 1D/2D/3D CNNs with source-image-separated validation and spatial ablation |
 | [predictive-agriculture-model](https://github.com/MORAWA-dev/predictive-agriculture-model) | Logistic Regression to classify crop types from soil measurements (N, P, K, pH) |
 
 ### 🤖 AI Agents & Experiments
